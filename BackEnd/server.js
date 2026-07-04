@@ -24,7 +24,7 @@ app.use('/api/projects', require('./routes/projectRoutes'));
 app.use('/api/team', require('./routes/teamMemberRoutes'));
 app.use('/api/blogs', require('./routes/blogRoutes'));
 app.use('/api/settings', require('./routes/settingsRoutes'));
-
+app.use('/api/contact', require('./routes/contactRoutes'));
 app.get('/', (req, res) => {
   res.send('Neoteric API is running...');
 });

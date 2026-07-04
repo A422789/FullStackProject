@@ -61,84 +61,40 @@
                         <div class="form-row">
 
                             <div class="form-group">
-
                                 <label>Full Name</label>
-
-                                <input
-                                    type="text"
-                                    placeholder="Your Name">
-
+                                <input type="text" id="contactFullName" placeholder="Your Name" required>
                             </div>
-
                             <div class="form-group">
-
                                 <label>Email</label>
-
-                                <input
-                                    type="email"
-                                    placeholder="your@email.com">
-
+                                <input type="email" id="contactEmail" placeholder="your@email.com" required>
                             </div>
-
                         </div>
-
                         <div class="form-row">
-
                             <div class="form-group">
-
                                 <label>Services</label>
-
-                                <select>
-
-                                    <option>Lorem Ipsum</option>
-                                    <option>Web Development</option>
-                                    <option>UI/UX Design</option>
-                                    <option>Graphic Design</option>
-
+                                <select id="contactServices">
+                                    <option value="General Inquiry">General Inquiry</option>
+                                    <option value="Web Development">Web Development</option>
+                                    <option value="UI/UX Design">UI/UX Design</option>
+                                    <option value="Graphic Design">Graphic Design</option>
                                 </select>
-
                             </div>
-
                             <div class="form-group">
-
                                 <label>Budget Range</label>
-
-                                <input
-                                    type="text"
-                                    placeholder="e.g. $1,000-$5,000">
-
+                                <input type="text" id="contactBudget" placeholder="e.g. $1,000-$5,000">
                             </div>
-
                         </div>
-
                         <div class="form-group">
-
                             <label>Phone Number</label>
-
-                            <input
-                                type="tel"
-                                placeholder="+000 0000 0000">
-
+                            <input type="tel" id="contactPhone" placeholder="+000 0000 0000">
                         </div>
-
                         <div class="form-group">
-
                             <label>Company / Organization</label>
-
-                            <input
-                                type="text"
-                                placeholder="Your company name">
-
+                            <input type="text" id="contactCompany" placeholder="Your company name">
                         </div>
-
                         <div class="form-group">
-
                             <label>Message</label>
-
-                            <textarea
-                                rows="8"
-                                placeholder="Tell us about your project......."></textarea>
-
+                            <textarea id="contactMessage" rows="8" placeholder="Tell us about your project......." required></textarea>
                         </div>
 
                         <button
@@ -264,6 +220,8 @@
     </div>
     <div class="nt-copyright">&copy; 2026 Neoteric Technologies. All rights reserved.</div>
   </footer>
+  <script src="../js/env.js"></script>
+  <script src="../js/publicPages_js/settings-api.js"></script>
   <script src="../js/contact-us.js"></script>
   <script src="../js/shared-layout.js"></script>
 </body>

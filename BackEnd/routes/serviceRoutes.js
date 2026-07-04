@@ -9,7 +9,7 @@ const {
 const { protect, authorize } = require('../middleware/authMiddleware');
 
 // Get services (Private — any logged-in user)
-router.get('/', protect, getServices);
+router.get('/', getServices);
 
 // Add, Edit, Delete services (Private for Admin only)
 router.post('/', protect, authorize('admin'), createService);

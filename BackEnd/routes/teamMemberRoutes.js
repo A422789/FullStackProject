@@ -9,7 +9,7 @@ const {
 const { protect, authorize } = require('../middleware/authMiddleware');
 
 // Get all team members (Private — any logged-in user)
-router.get('/', protect, getTeamMembers);
+router.get('/', getTeamMembers);
 
 // Add, Edit, Delete team members (Private for Admin only)
 router.post('/', protect, authorize('admin'), createTeamMember);

@@ -9,7 +9,7 @@ const {
 const { protect, authorize } = require('../middleware/authMiddleware');
 
 // Get all blog posts (Private — any logged-in user)
-router.get('/', protect, getBlogs);
+router.get('/', getBlogs);
 
 // Add, Edit, Delete blog posts (Private for Admin only)
 router.post('/', protect, authorize('admin'), createBlog);

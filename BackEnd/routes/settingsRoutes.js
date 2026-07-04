@@ -11,7 +11,7 @@ const {
 const { protect, authorize } = require('../middleware/authMiddleware');
 
 // Get all settings (Private — any logged-in user can view)
-router.get('/', protect, getSettings);
+router.get('/', getSettings);
 
 // Update all settings at once (Private - Admin only)
 router.put('/', protect, authorize('admin'), updateSettings);

@@ -9,7 +9,7 @@ const {
 const { protect, authorize } = require('../middleware/authMiddleware');
 
 // Get projects (Private — any logged-in user)
-router.get('/', protect, getProjects);
+router.get('/', getProjects);
 
 // Add, Edit, Delete projects (Private for Admin only)
 router.post('/', protect, authorize('admin'), createProject);

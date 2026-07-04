@@ -388,6 +388,78 @@ const settings = {
 };
 
 // ==========================================
+// 6. MESSAGES (from dashboard-messages.html)
+// ==========================================
+const messages = [
+  {
+    fullName: 'Ali Mohammed',
+    status: 'unread',
+    services: 'Web Development',
+    budgetRange: '$1k - $5k',
+    phone: '+972 598273728',
+    email: 'aisha@gmail.com',
+    company: 'Tech Startup',
+    message: 'Website Development Quote: I need a website for my startup. Can we schedule a call to discuss the requirements?',
+    createdAt: new Date('2026-01-25T10:30:00Z'),
+  },
+  {
+    fullName: 'Sara Hassan',
+    status: 'read',
+    services: 'UI/UX Design',
+    budgetRange: '$5k - $10k',
+    phone: '+972 598273728',
+    email: 'sara@gmail.com',
+    company: 'Mobile App Inc',
+    message: 'Design System Request: We need a complete design system for our mobile application. Please share your portfolio.',
+    createdAt: new Date('2026-01-25T09:15:00Z'),
+  },
+  {
+    fullName: 'Omar Khalil',
+    status: 'unread',
+    services: 'Motion Graphics',
+    budgetRange: '$1k - $5k',
+    phone: '+972 598273728',
+    email: 'omar@gmail.com',
+    company: 'Media Agency',
+    message: 'Product Launch Video: Looking for a team to create a 60-second product launch animation video.',
+    createdAt: new Date('2026-01-24T15:45:00Z'),
+  },
+  {
+    fullName: 'Lina Yousef',
+    status: 'read',
+    services: 'Branding',
+    budgetRange: '$5k - $10k',
+    phone: '+972 598273728',
+    email: 'lina@gmail.com',
+    company: 'Fintech Startup',
+    message: 'Logo & Brand Identity: Our company needs a complete rebrand. We are a tech startup in the fintech space.',
+    createdAt: new Date('2026-01-24T11:20:00Z'),
+  },
+  {
+    fullName: 'Karim Nasser',
+    status: 'unread',
+    services: 'Web Development',
+    budgetRange: '$10k+',
+    phone: '+972 598273728',
+    email: 'karim@gmail.com',
+    company: 'Retail Co',
+    message: 'E-Commerce Platform: We want to build a full e-commerce platform with payment integration and admin panel.',
+    createdAt: new Date('2026-01-23T14:10:00Z'),
+  },
+  {
+    fullName: 'Rania Saleh',
+    status: 'read',
+    services: 'Graphic Design',
+    budgetRange: 'Less than $1k',
+    phone: '+972 598273728',
+    email: 'rania@gmail.com',
+    company: 'Local Business',
+    message: 'Marketing Materials: Need a full set of marketing materials including brochure, flyer and social media templates.',
+    createdAt: new Date('2026-01-23T10:00:00Z'),
+  },
+];
+
+// ==========================================
 // EXPORTS
 // ==========================================
 module.exports = {
@@ -396,4 +468,5 @@ module.exports = {
   teamMembers,
   blogs,
   settings,
+  messages,
 };
