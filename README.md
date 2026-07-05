@@ -1,9 +1,9 @@
-﻿# 🚀 Neoteric Technologies — Full Stack Web Platform
+# 🚀 Neoteric Technologies — Full Stack Web Platform
 
 > **Release: MVP v1.0** | A full-stack company website with a dynamic admin dashboard, REST API backend, and public-facing frontend.
 
-[![Live Demo - Home](https://img.shields.io/badge/🌐_Live_Demo-Home_Page-4F46E5?style=for-the-badge)](https://famous-gumdrop-da8456.netlify.app/pages/home.html)
-[![Live Demo - Admin](https://img.shields.io/badge/🔐_Admin-Dashboard_Login-6D28D9?style=for-the-badge)](https://famous-gumdrop-da8456.netlify.app/dashboard/dashboard-login.html)
+[![Live Demo - Home](https://img.shields.io/badge/🌐_Live_Demo-Home_Page-4F46E5?style=for-the-badge)](https://full-stack-project-eight-ruby.vercel.app/pages/home.html)
+[![Live Demo - Admin](https://img.shields.io/badge/🔐_Admin-Dashboard_Login-6D28D9?style=for-the-badge)](https://full-stack-project-eight-ruby.vercel.app/dashboard/dashboard-login.html)
 [![API Status](https://img.shields.io/badge/⚡_API-Railway_Live-22C55E?style=for-the-badge)](https://fullstackproject-production-c3bd.up.railway.app/)
 
 ---
@@ -227,12 +227,13 @@ The platform uses a **JWT-based stateless authentication** system with **token b
 ```
 
 ### Security Measures (Current MVP)
-- ✅ Password hashing with **bcryptjs**
+- ✅ Password hashing with **bcryptjs** (salted, industry-standard)
 - ✅ JWT token expiration
 - ✅ Token blacklisting on logout (in-memory cache)
 - ✅ Role-based access control (RBAC)
 - ✅ Protected routes — all admin operations require valid token
 - ✅ CORS protection
+- ✅ Unhandled rejection handling to prevent server crashes
 
 ---
 
@@ -359,7 +360,7 @@ npm run dev
 - Auto-deploys on every `git push` to `main`
 - Environment variables configured in Railway Variables dashboard
 
-### Frontend → Vercel / Netlify
+### Frontend → Vercel
 - Publish directory: `Frontend/`
 - Auto-deploys on every `git push` to `main`
 - Zero-config static hosting
@@ -376,6 +377,7 @@ npm run dev
 - [ ] **Rate Limiting** — `express-rate-limit` on login and API endpoints to prevent brute-force attacks
 - [ ] **Helmet.js** — HTTP security headers middleware
 - [ ] **Input Sanitization** — `express-mongo-sanitize` to prevent NoSQL injection
+- [ ] **CSRF Protection** — Cross-site request forgery tokens for state-changing requests
 
 ### 📧 Email System
 - [ ] **Fix Production Email** — Migrate from SMTP (blocked on cloud platforms) to HTTP-based transactional email API
