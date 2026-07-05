@@ -1,7 +1,9 @@
 const nodemailer = require('nodemailer');
 
 const transporter = nodemailer.createTransport({
-  service: 'gmail',
+  host: 'smtp.gmail.com',
+  port: 2525,
+  secure: false,
   auth: {
     user: process.env.ADMIN_EMAIL,
     pass: process.env.ADMIN_PASSWORD,
@@ -9,7 +11,7 @@ const transporter = nodemailer.createTransport({
 });
 
 async function sendContactEmail({ fullName, email, phone, company, services, budgetRange, message }) {
-  const adminEmail = process.env.ADMIN_EMAIL || 'admin@neoteric.tech'; // We use the admin email from env
+  const adminEmail = process.env.ADMIN_EMAIL || 'admin@neoteric.tech';
 
   const html = `
     <div style="font-family: sans-serif; max-width: 600px; margin: auto;">
@@ -29,7 +31,7 @@ async function sendContactEmail({ fullName, email, phone, company, services, bud
 
   await transporter.sendMail({
     from: `"Neoteric Website" <${process.env.ADMIN_EMAIL}>`,
-    to: adminEmail, // Admin email
+    to: adminEmail,
     replyTo: email,
     subject: `New message from ${fullName} - Neoteric Contact Form`,
     html,

@@ -61,7 +61,7 @@ exports.deleteMessage = async (req, res) => {
     if (!message) {
       return res.status(404).json({ success: false, message: 'Message not found' });
     }
-    
+
     await message.deleteOne();
     res.status(200).json({ success: true, message: 'Message deleted' });
   } catch (error) {
